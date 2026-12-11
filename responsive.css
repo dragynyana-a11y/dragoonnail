@@ -1,0 +1,133 @@
+
+/* Existing phone layouts remain the default; tablet and desktop start at 768px. */
+.hero-address-btn{display:block;padding:12px 18px;margin-top:10px;border:1px solid rgba(245,240,235,.35);color:#F5F0EB;text-align:center;text-decoration:none;font:400 10px/1.4 var(--font-body,Inter,Arial,sans-serif);letter-spacing:3px;text-transform:uppercase;position:relative;z-index:3}
+.hero-address-btn:hover{background:rgba(245,240,235,.08)}
+.hero-address-btn:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+#kabinet,#mesto-obucheniya{scroll-margin-top:76px}
+.page-document h1,.page-document td,.page-document p{overflow-wrap:break-word}
+@media(min-width:768px){
+  body:not(.page-document){max-width:1200px}
+  body:not(.page-document)>section,body:not(.page-document)>.stats{padding:64px clamp(36px,6vw,76px)}
+  .navbar,.nav{padding-left:40px;padding-right:40px;gap:24px}
+  .navbar__brand,.navbar__link,.nav__links a{font-size:11px}
+  .navbar__menu,.nav__links{gap:24px}
+  .cookie-banner{max-width:720px}
+  :is(.page-gel,.page-vf) .modal,.page-base .modal__sheet{width:min(720px,calc(100vw - 48px));max-width:720px}
+  .modal__frame{height:min(720px,75svh)}
+  .site-footer,.footer{padding-left:40px;padding-right:40px}
+  .course-location h2{font-size:22px}
+  .course-location p,.course-location a{font-size:14px}
+  .page-home .hero{min-height:720px;max-height:900px;padding:70px clamp(36px,6vw,76px);justify-content:center}
+  .page-home .hero__photo-wrap{left:46%}
+  .page-home .hero__photo{object-position:center 40%!important}
+  .page-home .hero__overlay{background:linear-gradient(90deg,#3D0A15 0%,rgba(61,10,21,0) 35%)}
+  .page-home .hero__content{width:43%;text-align:left}
+  .page-home .hero__name{font-size:clamp(30px,4vw,48px);white-space:normal}
+  .page-home .hero__hook{line-height:1.9;letter-spacing:3px}
+  .page-home .hero__tagline{line-height:1.8}
+  .page-home .stats-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+  .page-home .stat-card{min-width:0}
+  .page-home .body-text,.page-home .segment-card__text,.page-home .reason__text{font-size:14px;line-height:1.85}
+  .page-home .about-photo-side{width:34%;max-width:340px;margin-left:36px}
+  .page-home .why-grid{grid-template-columns:1.2fr 1fr;gap:40px}
+  .page-home .why-photos{display:grid;grid-template-columns:1fr 1fr;align-items:start}
+  .page-home .segments{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+  .page-home .segment-card{padding:28px 22px}
+  .page-home .path-intro{font-size:14px;max-width:600px}
+  .page-home .path-steps{display:grid;grid-template-columns:1fr 1fr;gap:0 36px}
+  .page-home .courses{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+  .page-home .courses .btn-outline{padding:22px 12px;letter-spacing:2px;display:grid;place-items:center}
+  .page-home .carousel__item{flex-basis:31%}
+  .page-home .contact-btns{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .room{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 40px}
+  .room header{grid-column:1/-1;margin-bottom:30px}
+  .room .room-title{font-size:40px}
+  .room-cards{margin:0;align-content:center}
+  .room article p{font-size:12px}
+  .room-photos{width:100%;max-width:370px;margin:0 auto}
+  .room-address{grid-column:1/-1;margin-top:35px}
+  .room-address h3{font-size:13px}
+  .room-map iframe{height:260px}
+  .page-base .hero{min-height:720px;padding:70px clamp(36px,6vw,76px);justify-content:center}
+  .page-base .hero__photo{inset:0 0 0 46%}
+  .page-base .hero__photo::after{background:linear-gradient(90deg,#3D0A15,rgba(61,10,21,0) 35%)}
+  .page-base .hero>:is(.hero__tag,.hero__title,.hero__sub,.hero__badges,.btn,.hero-address-btn){width:43%}
+  .page-base .hero .hero__title{font-size:clamp(28px,4vw,48px);letter-spacing:1px}
+  .page-base .hero .hero__tag{font-size:9px;line-height:1.7;letter-spacing:2px}
+  .page-base .hero .hero__sub{font-size:22px}
+  .page-base .hero .hero__badges span{font-size:8px;letter-spacing:1px}
+  .page-base .text{max-width:68ch;font-size:16px}
+  .page-base .approach__photo{width:43%;float:right;aspect-ratio:3/4;margin:0 0 30px 44px}
+  .page-base #podhod{display:flow-root}
+  .page-base .facts{clear:both}
+  .page-base .who{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+  .page-base .who__item--wide{grid-column:auto;flex-direction:column}
+  .page-base .plans{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+  .page-base .docs{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  .page-base .gallery__item{flex-basis:32%}
+  .page-base .contacts{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .page-base .sticky-cta{width:min(900px,100%)}
+  .page-gel .hero{min-height:720px;padding:70px clamp(36px,6vw,76px);justify-content:center}
+  .page-gel .hero__bg{left:46%}
+  .page-gel .hero__overlay{background:linear-gradient(90deg,#3D0A15 42%,rgba(61,10,21,.1) 78%)}
+  .page-gel .hero__content{width:43%}
+  .page-gel .hero__title{font-size:58px}
+  .page-gel .hero__title-bold{font-size:32px}
+  .page-gel .hero__lead{max-width:none;font-size:16px}
+  :is(.page-gel,.page-vf) .sec-title{font-size:38px}
+  :is(.page-gel,.page-vf) .sec-lead{max-width:70ch;font-size:15px}
+  :is(.page-gel,.page-vf) .step-title{font-size:44px}
+  :is(.page-gel,.page-vf) .step-hook{max-width:72ch;font-size:15px}
+  :is(.page-gel,.page-vf) .tariff-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
+  :is(.page-gel,.page-vf) .tariff-card{min-width:0;padding:24px 18px;display:flex;flex-direction:column}
+  :is(.page-gel,.page-vf) .tariff-btns{margin-top:auto;padding-top:16px}
+  :is(.page-gel,.page-vf) .tariff-card .btn{padding:16px 10px;letter-spacing:2px}
+  :is(.page-gel,.page-vf) .tariff-name{font-size:18px}
+  :is(.page-gel,.page-vf) .tariff-price{font-size:30px}
+  :is(.page-gel,.page-vf) .contact-btns{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  :is(.page-gel,.page-vf) .site-footer{padding-top:30px;padding-bottom:30px}
+  .page-gel .concept-photo{width:62%;max-width:620px}
+  .page-gel #step1,.page-gel #step2{display:flow-root}
+  .page-gel .step-photo{float:right;width:39%;margin:0 0 24px 36px}
+  .page-gel .step-card{margin-right:calc(39% + 36px)}
+  .page-gel .step-block-label{clear:both;padding-top:25px}
+  .page-gel .photo-strip__item{flex-basis:32%}
+  .page-vf .hero{min-height:720px}
+  .page-vf .hero__bg{left:46%;background-position:center}
+  .page-vf .hero__overlay{background:linear-gradient(90deg,#3D0A15 42%,rgba(61,10,21,0) 78%)}
+  .page-vf .hero__topbar{left:clamp(36px,6vw,76px);right:clamp(36px,6vw,76px)}
+  .page-vf .hero__topcontent{left:clamp(36px,6vw,76px);right:auto;top:150px;width:39%}
+  .page-vf .hero__title{font-size:clamp(34px,4.2vw,52px)}
+  .page-vf .hero__sub{font-size:24px}
+  .page-vf .hero__btnbottom{left:clamp(36px,6vw,76px);right:auto;width:36%;bottom:70px}
+  .page-vf .photo-accent{width:30%;max-width:300px;margin-left:30px;margin-bottom:25px}
+  .page-vf .photo-accent--left{margin-left:0;margin-right:30px}
+  .page-vf .carousel__item{flex-basis:31%}
+  .page-vf .entry-points{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+  .page-vf .entry-point{min-width:0}
+  .page-document main{max-width:960px;padding:56px 48px 70px}
+  .page-document main p,.page-document main li{font-size:15px}
+  .page-document .top{padding-left:max(36px,calc((100% - 864px)/2))}
+}
+@media(min-width:768px) and (max-width:1023px){
+  :is(.page-gel,.page-vf) .tariff-cards{grid-template-columns:1fr 1fr}
+  :is(.page-gel,.page-vf) .tariff-card:last-child{grid-column:1/-1;max-width:540px;width:100%;justify-self:center}
+  .page-home .segments{grid-template-columns:1fr}
+  .page-vf .entry-points{grid-template-columns:1fr}
+  .page-base .hero .hero__title{font-size:29px}
+  .page-home .hero__name{font-size:32px}
+}
+@media(prefers-reduced-motion:reduce){.hero-address-btn{scroll-behavior:auto}}
+
+/* Keep existing course navigation within narrow phones. */
+@media(max-width:430px){
+  :is(.page-gel,.page-vf) .navbar{padding-left:10px;padding-right:10px;gap:6px}
+  :is(.page-gel,.page-vf) .navbar__brand{font-size:8px;letter-spacing:1px;white-space:nowrap}
+  :is(.page-gel,.page-vf) .navbar__menu{min-width:0;gap:4px}
+  :is(.page-gel,.page-vf) .navbar__link{font-size:7px;letter-spacing:1px;padding:6px 7px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}
+
+@media(max-width:767px){
+  .page-gel .hero,.page-vf .hero{min-height:calc(100svh - 54px)}
+}
