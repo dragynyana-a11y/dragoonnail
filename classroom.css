@@ -1,0 +1,25 @@
+
+.room{background:#3D0A15;color:#FAF7F4;padding:36px 26px 28px;scroll-margin-top:70px;font-family:Inter,Arial,sans-serif}
+.room header{text-align:center;padding-bottom:24px;border-bottom:1px solid #faf7f426}
+.room-label{font-size:8px;letter-spacing:2.3px;opacity:.65}
+.room .room-title{font-family:var(--font-display,Georgia,serif);font-size:30px;font-weight:400;line-height:1.2;letter-spacing:1px;margin:13px 0 0}
+.room-cards{display:grid;grid-template-columns:1fr 1fr;gap:25px 22px;margin:26px 0}
+.room article{text-align:center}
+.room-icon{width:43px;height:43px;border:1px solid #faf7f455;display:grid;place-items:center;margin:0 auto 12px}
+.room-icon svg{width:27px;height:27px}
+.room article h2{font-family:Inter,Arial,sans-serif;font-size:13px;font-weight:500;line-height:1.4;min-height:36px;margin:0 0 8px;letter-spacing:0;text-transform:none}
+.room article p{font-size:11px;line-height:1.7;margin:0;opacity:.85;font-weight:400}
+.room-photos{max-width:310px;margin:28px auto;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.room-photos img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;display:block}
+.room-photos .room-fourth{object-position:center 38%}
+.room-address{border-top:1px solid #faf7f426;padding-top:20px;text-align:center}
+.room-address h3{font:400 13px/1.5 Inter,Arial,sans-serif;margin:9px 0 17px;letter-spacing:0}
+.room-map{border:1px solid #faf7f440}
+.room-map iframe{display:block;border:0;width:100%;height:200px}
+.room-map-link{display:block;text-align:center;margin-top:12px;font-size:12px;color:#FAF7F4;text-decoration:underline;text-underline-offset:4px}
+.course-location{padding:25px 24px;background:#3D0A15;color:#FAF7F4;font-family:Inter,Arial,sans-serif;text-align:center;scroll-margin-top:70px}
+.course-location h2{font:400 18px/1.4 Inter,Arial,sans-serif;margin:0 0 8px;letter-spacing:0}
+.course-location p{font:400 12px/1.7 Inter,Arial,sans-serif;margin:0 0 12px}
+.course-location-links{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:center}
+.course-location a{font-size:12px;color:inherit;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:360px){.room{padding-left:18px;padding-right:18px}.room-cards{gap:22px 14px}.room .room-title{font-size:26px}}
