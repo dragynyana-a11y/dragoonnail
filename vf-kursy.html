@@ -1818,7 +1818,7 @@
         <p class="tariff-desc">Офлайн · 2 дня · Малая группа · Все материалы включены</p>
         <div class="tariff-btns">
           <button class="btn btn--dark" onclick="openModal('ВФ под ключ 1.0', '23 000 ₽', 'vf-1')">Забронировать место</button>
-          <a href="#" class="btn btn--outline-dark" onclick="goToPay(event, 'vf-1', '23000')">Оплатить</a>
+          <a href="https://t.me/dragunyana" class="btn btn--outline-dark" target="_blank" rel="noopener">Записаться в Telegram</a>
           <a href="#kontakty" class="btn btn--ghost-dark">Задать вопрос</a>
         </div>
       </div>
@@ -1840,7 +1840,7 @@
         <p class="tariff-desc">Офлайн · 1 день · Малая группа</p>
         <div class="tariff-btns">
           <button class="btn btn--dark" onclick="openModal('ВФ под ключ 2.0', '18 000 ₽', 'vf-2')">Забронировать место</button>
-          <a href="#" class="btn btn--outline-dark" onclick="goToPay(event, 'vf-2', '18000')">Оплатить</a>
+          <a href="https://t.me/dragunyana" class="btn btn--outline-dark" target="_blank" rel="noopener">Записаться в Telegram</a>
           <a href="#kontakty" class="btn btn--ghost-dark">Задать вопрос</a>
         </div>
       </div>
@@ -1861,7 +1861,7 @@
         <p class="tariff-desc">Офлайн · 1 день · Малая группа</p>
         <div class="tariff-btns">
           <button class="btn btn--dark" onclick="openModal('Выкладной френч', '18 000 ₽', 'french')">Забронировать место</button>
-          <a href="#" class="btn btn--outline-dark" onclick="goToPay(event, 'french', '18000')">Оплатить</a>
+          <a href="https://t.me/dragunyana" class="btn btn--outline-dark" target="_blank" rel="noopener">Записаться в Telegram</a>
           <a href="#kontakty" class="btn btn--ghost-dark">Задать вопрос</a>
         </div>
       </div>
@@ -2105,26 +2105,7 @@
     }
     function closeModalOutside(e) { if (e.target.id === 'modal') closeModal(); }
 
-    // ▼ ИЗМЕНИТЬ ССЫЛКУ ЭКВАЙРИНГА ▼
-    const payLinks = {
-      'vf-1': '#',
-      'vf-2': '#',
-      'french': '#',
-      'pack-all': '#'
-    };
-    // ▲ ИЗМЕНИТЬ ССЫЛКУ ЭКВАЙРИНГА ▲
 
-    function goToPay(e, type, amount) {
-      e.preventDefault();
-      const date = getDateForType(type);
-      const url = payLinks[type];
-      if (!url || url === '#') {
-        alert('Скоро будет доступно. Пока — нажми «Забронировать место».\n\nВыбранная дата: ' + date);
-        return;
-      }
-      const sep = url.includes('?') ? '&' : '?';
-      window.location.href = url + sep + 'description=' + encodeURIComponent(type + ' ' + date);
-    }
 
 
     // ─── Scroll-fade animations ───

@@ -1402,7 +1402,7 @@
         <p class="tariff-desc">Офлайн · 1 день · Малая группа · Все материалы включены</p>
         <div class="tariff-btns">
           <button class="btn btn--dark" onclick="openModal('Ступень 1: Про гель. Укрепление', '13 000 ₽', 'ukreplenie')">Забронировать место</button>
-          <a href="#" class="btn btn--outline-dark" id="pay-1" onclick="goToPay(event, 'ukreplenie', '13000')">Оплатить</a>
+          <a href="https://t.me/dragunyana" class="btn btn--outline-dark" id="pay-1" target="_blank" rel="noopener">Записаться в Telegram</a>
           <a href="#kontakty" class="btn btn--ghost-dark">Задать вопрос</a>
         </div>
       </div>
@@ -1423,7 +1423,7 @@
         <p class="tariff-desc">Офлайн · 1 день · Малая группа · Все материалы включены</p>
         <div class="tariff-btns">
           <button class="btn btn--dark" onclick="openModal('Ступень 2: Про гель. Архитектура', '15 000 ₽', 'arhitektura')">Забронировать место</button>
-          <a href="#" class="btn btn--outline-dark" id="pay-2" onclick="goToPay(event, 'arhitektura', '15000')">Оплатить</a>
+          <a href="https://t.me/dragunyana" class="btn btn--outline-dark" id="pay-2" target="_blank" rel="noopener">Записаться в Telegram</a>
           <a href="#kontakty" class="btn btn--ghost-dark">Задать вопрос</a>
         </div>
       </div>
@@ -1455,7 +1455,7 @@
         <p class="tariff-desc" style="opacity:0.8">Две ступени подряд — полная картина работы с гелем. От понимания материала до сложной архитектуры.</p>
         <div class="tariff-btns">
           <button class="btn btn--cream" onclick="openModal('Пакет: обе ступени', '25 000 ₽', 'pack')">Забронировать место</button>
-          <a href="#" class="btn btn--outline-cream" id="pay-pack" onclick="goToPay(event, 'pack', '25000')">Оплатить</a>
+          <a href="https://t.me/dragunyana" class="btn btn--outline-cream" id="pay-pack" target="_blank" rel="noopener">Записаться в Telegram</a>
           <a href="#kontakty" class="btn btn--outline-cream" style="opacity:0.7">Задать вопрос</a>
         </div>
       </div>
@@ -1681,31 +1681,7 @@
       if (e.target.id === 'modal') closeModal();
     }
 
-    // ▼ ИЗМЕНИТЬ ССЫЛКУ ЭКВАЙРИНГА ▼
-    // Когда получишь ссылку от банка — впиши её в payBaseUrl
-    // Можно использовать разные ссылки для каждого курса:
-    //   ukreplenie: 'https://pay.bank.ru/abc123'
-    //   arhitektura: 'https://pay.bank.ru/xyz456'
-    //   pack: 'https://pay.bank.ru/pack789'
-    const payLinks = {
-      ukreplenie: '#',
-      arhitektura: '#',
-      pack: '#'
-    };
-    // ▲ ИЗМЕНИТЬ ССЫЛКУ ЭКВАЙРИНГА ▲
 
-    function goToPay(e, type, amount) {
-      e.preventDefault();
-      const date = getDateForOpenModal(type);
-      const baseUrl = payLinks[type];
-      if (!baseUrl || baseUrl === '#') {
-        alert('Скоро будет доступно. Пока — нажми «Забронировать место», Яна свяжется и пришлёт ссылку на оплату.\n\nВыбранная дата: ' + date);
-        return;
-      }
-      // Добавляем дату как параметр (если эквайринг поддерживает)
-      const sep = baseUrl.includes('?') ? '&' : '?';
-      window.location.href = baseUrl + sep + 'description=' + encodeURIComponent(type + ' ' + date);
-    }
 
   </script>
 
