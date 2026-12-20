@@ -1,0 +1,23 @@
+
+[data-january-offer][hidden]{display:none!important}
+.promotions{scroll-margin-top:76px;background:#3D0A15;color:#FAF7F4}
+.january-offer-banner{padding:18px 20px;margin:0 0 24px;border:1px solid currentColor;font:400 12px/1.7 var(--font-body,Inter,Arial,sans-serif)}
+.january-offer-banner>strong{display:block;font-weight:600;font-size:14px;margin-bottom:8px}
+.january-offer-banner p{margin:0;font:inherit}
+.promotion-rules{font:400 11px/1.7 var(--font-body,Inter,Arial,sans-serif);opacity:.7}
+.january-package-comparison{font:400 12px/1.6 var(--font-body,Inter,Arial,sans-serif);margin:8px 0 14px;opacity:.8}
+
+.promotion-grid{display:grid;gap:18px;margin:0 0 24px}
+.promotion-card{padding:24px 20px;border:1px solid rgba(245,240,235,.3)}
+.promotion-card .promotion-percent{font:400 42px/1.1 var(--font-display,Georgia,serif);margin:0 0 15px}
+.promotion-card h3{font:500 17px/1.4 var(--font-body,Inter,Arial,sans-serif);margin:0 0 12px}
+.promotion-card p{font:400 13px/1.75 var(--font-body,Inter,Arial,sans-serif);margin:0}
+@media(min-width:640px){.promotion-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+.promotion-link{display:inline-block;margin-top:18px;padding:8px 0;color:inherit;text-decoration:underline;text-underline-offset:4px;font-size:12px}
+.early-prices{margin-top:16px;font-size:12px}
+.early-prices summary{cursor:pointer;line-height:1.6}
+.early-prices ul{margin:12px 0 0;padding-left:18px}
+.early-prices li{margin:8px 0;line-height:1.7}
+#tarif-pack{scroll-margin-top:76px}
+@media(min-width:640px) and (max-width:900px){.promotion-grid{grid-template-columns:1fr 1fr}.promotion-card:first-child{grid-column:1/-1}}

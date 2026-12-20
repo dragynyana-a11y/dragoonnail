@@ -788,7 +788,7 @@
       border-color: var(--cream);
     }
     .cookie-banner__btn:hover { opacity: 0.85; }
-  
+
     /* ─── АНИМАЦИИ ШАПКИ ─── */
     @keyframes heroZoom { from { transform: scale(1.12); } to { transform: scale(1); } }
     @keyframes heroFade { from { opacity: 0; } to { opacity: 1; } }
@@ -808,7 +808,7 @@
     @media (prefers-reduced-motion: reduce) {
       .hero__photo, .hero__overlay, .hero__frame, .hero__hook, .hero__name, .hero__tagline, .hero__content .btn-outline { animation: none; }
     }
-  
+
     /* ─── АНИМАЦИИ ПРИ ПРОКРУТКЕ ─── */
     .scroll-progress { position: fixed; top: 0; left: 0; z-index: 300; width: 100%; height: 1px; background: #F5F0EB; opacity: 0.7; transform-origin: 0 50%; transform: scaleX(0); pointer-events: none; }
     .js [data-r] { opacity: 0; transform: translateY(24px); transition: opacity 1s cubic-bezier(.2,.7,.1,1), transform 1s cubic-bezier(.2,.7,.1,1); transition-delay: var(--d, 0s); }
@@ -829,6 +829,8 @@
   </style>
 <link rel="stylesheet" href="classroom.css?v=20261211">
   <link rel="stylesheet" href="responsive.css?v=20261211b">
+<link rel="stylesheet" href="january-offer.css?v=20261220">
+<script src="january-offer.js?v=20261220" defer></script>
 </head>
 <body class="page-home">
 
@@ -854,6 +856,7 @@
       <a href="#zapisatsya" class="btn-outline">Записаться</a>
       <a href="#kursy" class="btn-outline">Курсы</a>
       <a href="#kabinet" class="hero-address-btn">Адрес</a>
+      <a href="#akcii" class="hero-address-btn">Акции</a>
     </div>
   </div>
 
@@ -1048,6 +1051,7 @@
   <section id="kursy">
     <p class="label">Обучение</p>
     <hr class="divider" />
+
     <div class="courses">
       <a href="vf-kursy.html" class="btn-outline">Верхние формы</a>
       <a href="gel-kursy.html" class="btn-outline">Курсы по гелю</a>
@@ -1103,6 +1107,16 @@
   <!-- ═══════════════════════════════════
        ЗАПИСАТЬСЯ — DARK
   ═══════════════════════════════════ -->
+<section class="promotions" id="akcii" aria-labelledby="promotions-title"><p class="label">Акции</p><h2 id="promotions-title" class="contact-title">Предложения<br>на обучение</h2><div class="promotion-grid"><article class="promotion-card"><p class="promotion-percent">3 000 ₽</p><h3>Экономия на пакете «ПРО Гель»</h3><p>Укрепление и архитектура вместе — <strong>25 000 ₽</strong>. При покупке по отдельности — 28 000 ₽.</p><a class="promotion-link" href="gel-kursy.html#tarif-pack">Посмотреть пакет →</a></article>
+<article class="promotion-card"><p class="promotion-percent">10%</p><h3>На следующую ступень верхних форм</h3><p>После двухдневного курса «Верхние формы под ключ 1.0» — скидка 10% на однодневный курс «Верхние формы под ключ 2.0». Без ограничения по времени.</p></article>
+<article class="promotion-card"><p class="promotion-percent">5%</p><h3>На второй курс в одном месяце</h3><p>Если проходишь два курса в одном календарном месяце — например, оба в январе или оба в феврале, — на второй курс действует скидка 5%.</p></article>
+</div><aside class="january-offer-banner" data-january-offer hidden><strong>Январские курсы по прежней цене</strong><p>Запишись и внеси предоплату до 31 декабря 2026 включительно — сохраню прежнюю стоимость всего курса, включая остаток оплаты.</p><details class="early-prices"><summary>Прежние цены для ранней записи</summary><ul>
+<li>Базовый курс: 5 дней — 35 000 ₽; 3 дня — 20 000 ₽.</li>
+<li>ВФ 1.0: 16 990 ₽ с сертификатом / 19 000 ₽ со свидетельством.</li>
+<li>ВФ 2.0: 13 990 ₽ с сертификатом / 16 000 ₽ со свидетельством.</li>
+<li>Укрепление гелем — 9 990 ₽; архитектура — 10 990 ₽.</li>
+<li>Пакет «ПРО Гель» — 18 500 ₽; выкладной френч — 14 990 ₽.</li>
+</ul></details></aside><p class="promotion-rules">Акции и скидки не суммируются и не применяются дополнительно к готовым пакетам. Если подходят несколько предложений, применяется одно — более выгодное.</p></section>
 <section class="room" id="kabinet" aria-label="Где проходит обучение"><header><span class="room-label">ШКОЛА МАНИКЮРА ЯНЫ ДРАГУН</span><h2 class="room-title">ГДЕ ПРОХОДИТ<br>ОБУЧЕНИЕ</h2></header><div class="room-cards"><article><div class="room-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="9" width="13" height="11" rx="2"/><circle cx="8.5" cy="14" r="2.5"/><path d="M16 17h2l2-12 2 .3-2 12.7M15 19h3l2-2"/></svg></div><h2>Профессиональное<br>оборудование</h2><p>На время обучения предоставляются профессиональный аппарат, лампа для полимеризации и маникюрный пылесос.</p></article><article><div class="room-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h7v11H4zM6 10V6h3v4M15 9h5v12h-5zM16 9V4h3v5M3 14h9M14 14h7"/></svg></div><h2>Материалы<br>и расходники</h2><p>Все необходимые материалы, расходники и средства защиты мастера предоставляются. С собой нужно взять только инструменты.</p></article><article><div class="room-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 5a3 3 0 0 1 0 6M18 15a5 5 0 0 1 3 5"/></svg></div><h2>Небольшие группы</h2><p>Занимаемся по 2–3 человека — я уделяю время каждой ученице.</p></article><article><div class="room-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h13v7a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM17 10h2a3 3 0 0 1 0 6h-2M7 3v3M11 2v4M15 3v3"/></svg></div><h2>Кухня</h2><p>Есть холодильник и микроволновка. Можно разогреть еду и перекусить в перерыве.</p></article></div><div class="room-photos"><img loading="lazy" decoding="async" width="1200" height="1600" src="classroom/classroom.webp" alt="Кабинет"><img loading="lazy" decoding="async" width="1200" height="1600" src="classroom/workplace.webp" alt="Рабочее место"><img loading="lazy" decoding="async" width="1200" height="1600" src="classroom/student.webp" alt="Яна с ученицей в студии"><img loading="lazy" decoding="async" width="1200" height="1600" class="room-fourth" src="classroom/equipment.webp" alt="Оборудованное рабочее место"></div><div class="room-address"><span class="room-label">АДРЕС ОБУЧЕНИЯ</span><h3>Реутов, Юбилейный проспект, 8</h3><div class="room-map"><iframe src="https://yandex.ru/map-widget/v1/?z=16&amp;mode=search&amp;text=%D0%A0%D0%B5%D1%83%D1%82%D0%BE%D0%B2%2C%20%D0%AE%D0%B1%D0%B8%D0%BB%D0%B5%D0%B9%D0%BD%D1%8B%D0%B9%20%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%2C%208" title="Карта: Реутов, Юбилейный проспект, 8" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div><a class="room-map-link" href="https://yandex.ru/maps/?text=%D0%A0%D0%B5%D1%83%D1%82%D0%BE%D0%B2%2C%20%D0%AE%D0%B1%D0%B8%D0%BB%D0%B5%D0%B9%D0%BD%D1%8B%D0%B9%20%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%2C%208" target="_blank" rel="noopener">Открыть в Яндекс Картах ↗</a></div></section>
 
   <section id="zapisatsya">
