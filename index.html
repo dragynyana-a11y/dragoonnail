@@ -829,8 +829,10 @@
   </style>
 <link rel="stylesheet" href="classroom.css?v=20261211">
   <link rel="stylesheet" href="responsive.css?v=20261211b">
-<link rel="stylesheet" href="january-offer.css?v=20261220">
+<link rel="stylesheet" href="january-offer.css?v=20261220b">
 <script src="january-offer.js?v=20261220" defer></script>
+<link rel="stylesheet" href="site-motion.css?v=2">
+<script src="site-motion.js?v=2" defer></script>
 </head>
 <body class="page-home">
 
@@ -1107,9 +1109,9 @@
   <!-- ═══════════════════════════════════
        ЗАПИСАТЬСЯ — DARK
   ═══════════════════════════════════ -->
-<section class="promotions" id="akcii" aria-labelledby="promotions-title"><p class="label">Акции</p><h2 id="promotions-title" class="contact-title">Предложения<br>на обучение</h2><div class="promotion-grid"><article class="promotion-card"><p class="promotion-percent">3 000 ₽</p><h3>Экономия на пакете «ПРО Гель»</h3><p>Укрепление и архитектура вместе — <strong>25 000 ₽</strong>. При покупке по отдельности — 28 000 ₽.</p><a class="promotion-link" href="gel-kursy.html#tarif-pack">Посмотреть пакет →</a></article>
+<section class="promotions" id="akcii" aria-labelledby="promotions-title"><p class="label">Акции</p><h2 id="promotions-title" class="contact-title">Предложения<br>на обучение</h2><div class="promotion-grid"><article class="promotion-card"><p class="promotion-package-label">Пакет — обе ступени</p><h3>Полный путь по гелю</h3><p class="promotion-percent">25 000 ₽</p><p class="promotion-old"><s>28 000 ₽</s></p><p>Укрепление и архитектура. В пакете — гайд «Список химических компонентов».</p><a class="promotion-link" href="gel-kursy.html#tarif-pack">Посмотреть пакет →</a></article>
 <article class="promotion-card"><p class="promotion-percent">10%</p><h3>На следующую ступень верхних форм</h3><p>После двухдневного курса «Верхние формы под ключ 1.0» — скидка 10% на однодневный курс «Верхние формы под ключ 2.0». Без ограничения по времени.</p></article>
-<article class="promotion-card"><p class="promotion-percent">5%</p><h3>На второй курс в одном месяце</h3><p>Если проходишь два курса в одном календарном месяце — например, оба в январе или оба в феврале, — на второй курс действует скидка 5%.</p></article>
+<article class="promotion-card"><p class="promotion-percent">10%</p><h3>На второй курс в одном месяце</h3><p>Если проходишь два курса в одном календарном месяце — например, оба в январе или оба в феврале, — на второй курс действует скидка 10%.</p></article>
 </div><aside class="january-offer-banner" data-january-offer hidden><strong>Январские курсы по прежней цене</strong><p>Запишись и внеси предоплату до 31 декабря 2026 включительно — сохраню прежнюю стоимость всего курса, включая остаток оплаты.</p><details class="early-prices"><summary>Прежние цены для ранней записи</summary><ul>
 <li>Базовый курс: 5 дней — 35 000 ₽; 3 дня — 20 000 ₽.</li>
 <li>ВФ 1.0: 16 990 ₽ с сертификатом / 19 000 ₽ со свидетельством.</li>
@@ -1206,7 +1208,7 @@
         if (m) { counters.push(el); el.dataset.end = m[1]; el.dataset.suf = m[2]; if (!reduce) el.textContent = '0' + m[2]; }
       });
       function countUp(el) {
-        var end = +el.dataset.end, suf = el.dataset.suf, t0 = performance.now(), dur = 1700;
+        var end = +el.dataset.end, suf = el.dataset.suf, t0 = performance.now(), dur = 900;
         if (reduce) { el.textContent = end + suf; return; }
         (function step(t) {
           var p = Math.min((t - t0) / dur, 1);
@@ -1223,7 +1225,7 @@
           if (n && n.dataset.end) countUp(n);
           io.unobserve(e.target);
         });
-      }, { threshold: 0.15, rootMargin: '0px 0px -5% 0px' });
+      }, { threshold: 0, rootMargin: '0px 0px -24px 0px' });
       document.querySelectorAll('[data-r], .divider, .about-signature').forEach(function (el) { io.observe(el); });
 
       // полоса прогресса

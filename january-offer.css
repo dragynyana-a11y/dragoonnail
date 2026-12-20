@@ -21,3 +21,10 @@
 .early-prices li{margin:8px 0;line-height:1.7}
 #tarif-pack{scroll-margin-top:76px}
 @media(min-width:640px) and (max-width:900px){.promotion-grid{grid-template-columns:1fr 1fr}.promotion-card:first-child{grid-column:1/-1}}
+
+.promotion-old{opacity:.6;margin:0 0 14px!important}
+.promotion-package-label{font-size:10px!important;letter-spacing:2px;text-transform:uppercase;margin-bottom:12px!important}
+.tariff-promo{clear:both;margin:24px 0 0;padding:16px 18px;border:1px solid currentColor;font:400 12px/1.7 var(--font-body,Inter,Arial,sans-serif)}
+.tariff-promo p{font:inherit;margin:0 0 8px}
+.tariff-promo strong{font-weight:600}
+.tariff-promo a{color:inherit;text-decoration:underline;text-underline-offset:4px;font-size:12px}

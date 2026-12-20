@@ -394,6 +394,9 @@
   </style>
 <link rel="stylesheet" href="classroom.css?v=20261211">
   <link rel="stylesheet" href="responsive.css?v=20261211b">
+<link rel="stylesheet" href="site-motion.css?v=2">
+<script src="site-motion.js?v=2" defer></script>
+<link rel="stylesheet" href="january-offer.css?v=20261220b">
 </head>
 <body class="page-base">
 
@@ -692,6 +695,7 @@
       </article>
     </div>
     <p class="plans__note">Подробные условия обучения — в <a href="oferta.html">оферте</a></p>
+  <aside class="tariff-promo" aria-label="Акция на второй курс"><p><strong>10% на второй курс</strong> в одном календарном месяце. На все направления обучения.</p><a href="index.html#akcii">Условия акций →</a></aside>
   </section>
 
   <!-- 6 ─── РАБОТЫ УЧЕНИЦ [светлый] ─── -->
@@ -867,7 +871,7 @@
         if (el.dataset.count) countUp(el);
         io.unobserve(el);
       });
-    }, { threshold: 0.15, rootMargin: '0px 0px -5% 0px' });
+    }, { threshold: 0, rootMargin: '0px 0px -24px 0px' });
     document.querySelectorAll('[data-r], .mask, [data-count], [data-corners]').forEach(el => io.observe(el));
 
     // ─── Счётчики цифр ───
@@ -875,7 +879,7 @@
     function countUp(el) {
       const end = +el.dataset.count;
       if (reduce) { el.textContent = end; return; }
-      const t0 = performance.now(), dur = 1700;
+      const t0 = performance.now(), dur = 900;
       (function step(t) {
         const p = Math.min((t - t0) / dur, 1);
         el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3)));

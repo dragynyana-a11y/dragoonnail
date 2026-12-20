@@ -1,0 +1,53 @@
+
+:root{--motion-ease:cubic-bezier(.2,.7,.1,1)}
+@keyframes site-enter{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes site-photo{from{opacity:.5;transform:scale(1.025)}to{opacity:1;transform:scale(1)}}
+@keyframes site-modal{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+/* Hero: one sequence for old buttons and recently added navigation. */
+.js .hero{overflow:hidden}
+.js .hero :is(.hero__hook,.hero__name,.hero__tagline,.hero__tag,.hero__title,.hero__sub,.hero__lead,.hero__meta,.hero__badges),
+.js .hero__content>a,.js .hero>.btn,.js .hero>.hero-address-btn,.js .hero__btnbottom>a{
+ animation:site-enter .55s var(--motion-ease) both;animation-delay:var(--intro-delay,.12s);
+ transition:none;
+}
+.js .hero :is(.hero__hook,.hero__tag){--intro-delay:.05s}
+.js .hero :is(.hero__name,.hero__title){--intro-delay:.12s}
+.js .hero :is(.hero__tagline,.hero__sub,.hero__lead){--intro-delay:.19s}
+.js .hero :is(.hero__meta,.hero__badges){--intro-delay:.26s}
+.js .hero__content>a:nth-of-type(1),.js .hero>.btn,.js .hero__btnbottom>a:nth-of-type(1){--intro-delay:.33s}
+.js .hero__content>a:nth-of-type(2),.js .hero>.hero-address-btn,.js .hero__btnbottom>a:nth-of-type(2){--intro-delay:.40s}
+.js .page-home .hero__content>a:nth-of-type(3){--intro-delay:.47s}
+.js .page-home .hero__content>a:nth-of-type(4){--intro-delay:.54s}
+.js .hero__content>a:nth-of-type(n){animation-delay:var(--intro-delay,.33s)}
+.js .hero__overlay{animation:none;opacity:1}
+.js .hero__frame{animation:site-enter .7s var(--motion-ease) both;animation-delay:0s}
+.js .page-home .hero__photo,.js .hero__bg,.js .page-base .hero__photo>img{animation:site-photo .9s var(--motion-ease) both;transition:none}
+.js .page-base .hero__photo{opacity:1;transform:none;transition:none}
+.js .hero .mask,.js .hero .mask>span{transform:none;clip-path:none;opacity:1;transition:none}
+.js .hero__tag i,.js .hero__scroll span::after{animation:none}
+/* Existing scroll reveals use the same short duration and no lateral sweep. */
+.js [data-r],.js [data-r="left"],.js [data-r="photo"]{transform:translateY(12px);clip-path:none;transition:opacity .55s var(--motion-ease),transform .55s var(--motion-ease);transition-delay:0s}
+.js [data-r="photo"]{opacity:0}
+.js [data-r].in,.js [data-r="photo"].in{opacity:1;transform:none;clip-path:none}
+.js [data-r="photo"] img,.js [data-r="photo"].in img{transform:none;transition:none}
+.js .mask>span{transition-duration:.55s;transition-delay:0s}
+.js .who__photo{clip-path:none;transition:none}
+.js .about-signature{letter-spacing:6px;transition:opacity .55s var(--motion-ease)}
+.js .divider{transition-duration:.55s;transition-delay:0s}
+.js .bg-num{transform:none!important}
+.fade-in{opacity:1;transform:none}
+.js .fade-in{opacity:0;transform:translateY(12px);transition:opacity .55s var(--motion-ease),transform .55s var(--motion-ease)}
+.js .fade-in.is-visible{opacity:1;transform:none}
+.js .reveal-img::before{transition:opacity .55s var(--motion-ease);transform:none}
+.js .reveal-img.is-visible::before{opacity:0;transform:none;pointer-events:none}
+.js .tl-step,.js .tl-step__dot{transition-duration:.55s;transition-timing-function:var(--motion-ease)}
+.motion-ready [data-motion-reveal]{opacity:0;transform:translateY(12px);transition:opacity .55s var(--motion-ease),transform .55s var(--motion-ease)}
+.motion-ready [data-motion-reveal].motion-visible{opacity:1;transform:none}
+.modal-overlay.active>.modal,.page-base .modal.open>.modal__sheet{animation:site-modal .25s var(--motion-ease) both}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto!important}
+ .js .reveal-img::before{display:none}
+ .js .tl-step,.js .tl-step__dot{opacity:1;transition:none!important}
+ .js .hero *,.js [data-r],.js .mask>span,.js .who__photo,.js .about-signature,.js .divider,.js .fade-in,.motion-ready [data-motion-reveal],.modal,.modal__sheet{
+ animation:none!important;transition:none!important;transform:none;clip-path:none;opacity:1}
+}

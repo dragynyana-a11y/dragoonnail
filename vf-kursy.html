@@ -1,6 +1,7 @@
 ﻿<!DOCTYPE html>
 <html lang="ru">
 <head>
+  <script>document.documentElement.classList.add('js')</script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Верхние формы · Три ступени роста — Dragoon.Nail</title>
@@ -1390,6 +1391,9 @@
   </style>
 <link rel="stylesheet" href="classroom.css?v=20261211">
   <link rel="stylesheet" href="responsive.css?v=20261211b">
+<link rel="stylesheet" href="site-motion.css?v=2">
+<script src="site-motion.js?v=2" defer></script>
+<link rel="stylesheet" href="january-offer.css?v=20261220b">
 </head>
 <body class="page-vf">
 
@@ -1863,6 +1867,7 @@
       </div>
 
     </div>
+  <aside class="tariff-promo" aria-label="Акция на второй курс"><p><strong>10% на второй курс</strong> в одном календарном месяце. На все направления обучения.</p><a href="index.html#akcii">Условия акций →</a></aside>
   </section>
 
   <!-- ─── БОНУСЫ ─── -->
@@ -2130,7 +2135,7 @@
           fadeObserver.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.15 });
+    }, { threshold: 0, rootMargin: '0px 0px -24px 0px' });
     document.querySelectorAll('.fade-in').forEach(el => fadeObserver.observe(el));
 
     // ─── Progress bar ───
@@ -2149,7 +2154,7 @@
           revealObserver.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.3 });
+    }, { threshold: 0 });
     document.querySelectorAll('.reveal-img').forEach(el => revealObserver.observe(el));
 
     // ─── Timeline animation ───
@@ -2160,7 +2165,7 @@
           tlObserver.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.4 });
+    }, { threshold: 0 });
     document.querySelectorAll('.tl-step').forEach((el, i) => {
       setTimeout(() => tlObserver.observe(el), i * 100);
     });
